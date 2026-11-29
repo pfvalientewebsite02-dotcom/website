@@ -1,104 +1,588 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Home Page</title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="main.css">
-    </head>
-    <body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthy Minds, Healthy Spartans</title>
+<meta name="description" content="A simple health and wellness guide on exercise, nutrition, sleep, stress and daily habits for students and families.">
 
-        <nav class = "navbar bg-green">
-            <div class="container">
-                <div class = "navbar-content">
-                    <div class = "brand-and-toggler">
-                        <a href = "index.html" class = "navbar-brand">
-                            <img src = "eto.png" alt = "" class = "navbar-brand-icon">
-                            <span class = "navbar-brand-text">build <span>resume.</span>
-                        </a>
-                        <button type = "button" class = "navbar-toggler-btn">
-                            <div class = "bars">
-                                <div class = "bar"></div>
-                                <div class = "bar"></div>
-                                <div class = "bar"></div>
-                            </div>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </nav>
+</head>
+<body>
+  <link rel="stylesheet" href="style.css">
+<a class="skip" href="#pillars">Skip to content</a>
 
-        <header class = "header bg-bright" id = "header">
-            <div class = "container">
-                <div class = "header-content text-center">
-                    <h6 class = "text-uppercase text-blue-dark fs-14 fw-6 ls-1">online resume builder</h6>
-                    <h1 class = "lg-title">Only 2% of resumes make it pass the first round. Be in the top 2%</h1>
-                    <p class = "text-dark fs-18">Use professional field-tested resume templates that follow that exact 'resume rules' employers look for. Easy to use and done within minutes - try now for free!</p>
-                    <a href = "Clear all.html" class = "btn btn-primary text-uppercase">create my resume</a>
-                    <img src = "resume.jpg">
-                </div>
-            </div>
-        </header>
+<nav aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top">BATWHEALTH</a>
+  <ul class="menu">
+    <li><a href="#top">Home</a></li>
+    <li><a href="#pillars">Pillars</a></li>
+    <li><a href="#exercise">Exercise</a></li>
+    <li><a href="#guide">How to</a></li>
+    <li><a href="#nutrition">Nutrition</a></li>
+    <li><a href="#mind">Wellness</a></li>
+    <li><a href="#habits">Habits</a></li>
+    <li><a href="#faq">FAQs</a></li>
+    <li><a href="#coaches">Coaches</a></li>
+    <li><a href="#about">Contact</a></li>
+  </ul>
+  <div class="tools">
+    <button type="button" id="lang-btn">🌐 Tagalog</button>
+    <button type="button" id="theme-btn">🌙 Dark</button>
+  </div>
+</div>
+</nav>
 
-        <div class="section-one">
-            <div class="container">
-                <div class = "section-one-content">
-                    <div class="section-one-l">
-                        <img src = "resomee.webp">
-                    </div>
-                    <div class = "section-one-r text-center">
-                        <h2 class = "lg-title">Use the best resume maker as your guide!</h2>
-                        <p class = "text">Getting that dream job can seem like an impossible task. We're here to change that. Give yourself a real advantage with the best online resume maker: created by experts, imporved by data, trusted by millions of professionals.</p>
-                        <div class = "btn-group">
-                            <a href = "website.html" class = "btn btn-primary text-uppercase">create my resume</a>
-                            <a href = "https://youtu.be/lWndIXDBD_k?feature=shared" class = "btn btn-secondary text-uppercase">watch video</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<main>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Feel good in your body, every day.</h1>
+    <p>A simple guide to staying healthy: move more, eat well, sleep deeply, manage stress and build habits that last.</p>
+    <a class="btn" href="#exercise">Start moving</a>
+  </div>
+  <div class="breath" aria-hidden="true"><i></i><i></i><i></i><b>Breathe in.<br>Breathe out.</b></div>
+</div></header>
 
-        <div class = "section-two bg-bright">
-            <div class="container">
-                <div class="section-two-content">
-                    <div class = "section-items">
-                        <div class = "section-item">
-                            <div class = "section-item-icon">
-                                <img src = "oops.svg" alt = "">
-                            </div>
-                            <h5 class = "section-item-title">Make a resume that wins interviews!</h5>
-                            <p class = "text">Use our resume maker with its advanced creation tools to tell professional story that engages recruiters, hiring managers and even CEOs.</p>
-                        </div>
+<section id="pillars">
+  <div class="wrap">
+  <h2>The five pillars of good health</h2>
+  <p class="lead">Good health is not one big change. It is five small areas you look after a little every day.</p>
+  <div class="grid pillars-grid">
+    <div class="card"><span class="ico" aria-hidden="true">🏃</span><h3>Move</h3><p>Regular activity strengthens your heart, bones and mood.</p><ul><li>150 minutes of moderate activity a week</li><li>Strength training twice a week</li></ul></div>
+    <div class="card"><span class="ico" aria-hidden="true">🥗</span><h3>Eat well</h3><p>Food is fuel. Choose whole, colorful, mostly plant-based meals.</p><ul><li>5 servings of fruit and vegetables</li><li>Less sugar, salt and processed food</li></ul></div>
+    <div class="card"><span class="ico" aria-hidden="true">😴</span><h3>Sleep</h3><p>Your body repairs itself and your brain sorts memories at night.</p><ul><li>7 to 9 hours for adults</li><li>Same bedtime every day</li></ul></div>
+    <div class="card"><span class="ico" aria-hidden="true">🧘</span><h3>Calm your mind</h3><p>Stress you never release shows up as tension, poor sleep and low energy.</p><ul><li>Breathing and short breaks</li><li>Talk to people you trust</li></ul></div>
+    <div class="card"><span class="ico" aria-hidden="true">💧</span><h3>Hydrate</h3><p>Water helps digestion, focus, temperature control and energy.</p><ul><li>About 6 to 8 glasses a day</li><li>Drink more when hot or active</li></ul></div>
+  </div>
+</div>
+</section>
 
-                        <div class = "section-item">
-                            <div class = "section-item-icon">
-                                <img src = "oopsie.svg" alt = "">
-                            </div>
-                            <h5 class = "section-item-title">Resume writing made easy!</h5>
-                            <p class = "text">Resume writing has never been this effortless. Pre-generated text, visual designs and more - all already integrated into the resume maker. Just fill in your details.</p>
-                        </div>
+<section id="exercise" class="alt ex"><div class="wrap">
+  <h2>Exercise: pick a workout</h2>
+  <p class="lead">No gym needed. Open a workout card to see the moves, reps and tips.</p>
+  <div class="grid">
+    <a class="card" href="#cardio"><span class="ico" aria-hidden="true">❤️</span><h3>Cardio</h3><p>Raise your heart rate and build stamina. 20 minutes.</p><span>See the moves</span></a>
+    <a class="card" href="#strength"><span class="ico" aria-hidden="true">💪</span><h3>Strength</h3><p>Build muscle and protect your joints. 25 minutes.</p><span>See the moves</span></a>
+    <a class="card" href="#stretch"><span class="ico" aria-hidden="true">🤸</span><h3>Stretch</h3><p>Stay flexible and release tight muscles. 10 minutes.</p><span>See the moves</span></a>
+    <a class="card" href="#breathing"><span class="ico" aria-hidden="true">🌬️</span><h3>Breathing</h3><p>Calm your nervous system in 5 minutes.</p><span>See the moves</span></a>
+  </div>
 
-                        <div class = "section-item">
-                            <div class = "section-item-icon">
-                                <img src = "oopsies.svg" alt = "">
-                            </div>
-                            <h5 class = "section-item-title">A recruiter-tested CV maker tool</h5>
-                            <p class = "text">Our resume builder and its pre-generated content are tested by recruiters and IT experts. We help your CV become truly competitive in the hiring process.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <h2 class="section-spacer">A balanced week</h2>
+  <p class="lead">Use this as a starting point. Rest days are part of the plan, not a failure.</p>
+  <div class="table-scroll">
+    <table class="plan">
+    <thead><tr><th scope="col">Day</th><th scope="col">Activity</th><th scope="col">Time</th></tr></thead>
+    <tbody>
+      <tr><td>Monday</td><td>Cardio: brisk walk or jog</td><td>30 min</td></tr>
+      <tr><td>Tuesday</td><td>Strength: full body</td><td>25 min</td></tr>
+      <tr><td>Wednesday</td><td>Stretch and breathing</td><td>15 min</td></tr>
+      <tr><td>Thursday</td><td>Cardio: dance, cycling or swimming</td><td>30 min</td></tr>
+      <tr><td>Friday</td><td>Strength: full body</td><td>25 min</td></tr>
+      <tr><td>Saturday</td><td>Fun activity: hike, sports, play</td><td>45 min</td></tr>
+      <tr><td>Sunday</td><td>Rest, light walk, gentle stretch</td><td>Optional</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
 
-        <footer class = "footer bg-green">
-            <div class="container">
-                <div class = "footer-content text-center">
-                    <p class="fs-15">&copy;Copyright 2024. All Rights Reserved - <span>build.resume</span></p>
-                </div>
-            </div>
-        </footer>
-        
-    </body>
+<section id="guide" class="guide"><div class="wrap">
+  <h2>How to exercise: step by step</h2>
+  <p class="lead">Follow these six steps every time you work out. The whole routine takes about 40 minutes from start to finish.</p>
+  <ol class="guide-steps">
+    <li>
+      <h3>Check in with your body</h3>
+      <p>Ask yourself: do I feel well, rested and free of pain? If you feel sick, dizzy or have chest pain, skip today. If you have a health condition, ask a doctor first.</p></li>
+    <li>
+      <h3>Get ready</h3>
+      <p>Wear comfortable clothes and shoes, fill a water bottle and find a flat, clear space. Decide on today's goal, such as one 20-minute workout.</p></li>
+    <li>
+      <h3>Warm up for 5 minutes</h3>
+      <p>Walk in place, roll your shoulders and swing your arms. Your body should feel slightly warm and your breathing a little faster.</p></li>
+    <li>
+      <h3>Do your main workout</h3>
+      <p>Pick a workout above. Start with the easy version of each move, keep your back straight and breathe steadily. Never hold your breath.</p></li>
+    <li>
+      <h3>Cool down for 5 minutes</h3>
+      <p>Slow down to a gentle walk until your breathing is calm. Then stretch lightly, holding each stretch for 20 to 30 seconds.</p></li>
+    <li>
+      <h3>Recover and track it</h3>
+      <p>Drink water, eat something healthy and tick your daily checklist. Sleep well tonight so your muscles can repair.</p></li>
+  </ol>
+  <div class="rules">
+    <h3>Three golden rules</h3>
+    <ul>
+      <li>Go slow: add only 5 minutes or a few reps each week.</li>
+      <li>Good effort feels somewhat hard, never painful.</li>
+      <li>Stop and rest if you feel sharp pain, dizziness or chest pain.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="nutrition"><div class="wrap">
+  <h2>Healthy eating made simple</h2>
+  <p class="lead">Picture your plate at each main meal. You do not need to count every calorie to eat well.</p>
+  <div class="plate">
+    <div class="a"><strong>½</strong>Vegetables and fruit. Aim for many colors.</div>
+    <div class="b"><strong>¼</strong>Whole grains such as brown rice, oats, whole wheat bread.</div>
+    <div class="c"><strong>¼</strong>Protein such as fish, eggs, beans, tofu, lean meat.</div>
+    <div class="d"><strong>+</strong>Water, and a small amount of healthy fats like nuts or olive oil.</div>
+  </div>
+  <div class="grid section-grid">
+    <div class="card"><h3>Eat more of</h3>
+      <ul>
+        <li>Leafy greens, carrots, tomatoes, squash</li>
+        <li>Bananas, oranges, papaya, berries</li>
+        <li>Fish, beans, lentils, eggs</li>
+        <li>Nuts, seeds and plain yogurt</li>
+      </ul>
+    </div>
+    <div class="card"><h3>Eat less of</h3>
+      <ul>
+        <li>Soda, sweetened juice and energy drinks</li>
+        <li>Fried and fast food</li>
+        <li>Instant noodles and processed meats</li>
+        <li>Too much salt and added sugar</li>
+      </ul>
+    </div>
+    <div class="card"><h3>Smart habits</h3>
+      <ul>
+        <li>Do not skip breakfast</li>
+        <li>Eat slowly until about 80% full</li>
+        <li>Prepare meals ahead</li>
+        <li>Read food labels</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="mind" class="alt"><div class="wrap">
+  <h2>Sleep and mental wellness</h2>
+  <p class="lead">Rest and a calm mind are just as important as exercise and food.</p>
+  <div class="steps">
+    <div class="step">
+      <h3>Build a bedtime routine</h3>
+      <p>Go to bed and wake up at the same time. Dim the lights and put screens away 30 to 60 minutes before sleep.</p>
+    </div>
+    <div class="step">
+      <h3>Take real breaks</h3>
+      <p>Every hour of study or work, stand up, stretch and rest your eyes for a minute. Look at something far away.</p>
+    </div>
+    <div class="step">
+      <h3>Name your stress</h3>
+      <p>Write down what worries you, then split it into what you can control and what you cannot. Act on the first list.</p>
+    </div>
+    <div class="step">
+      <h3>Stay connected</h3>
+      <p>Talk to family and friends. If sadness or anxiety lasts for weeks, speak with a counselor or doctor. Asking for help is a strength.</p>
+    </div>
+    <div class="step">
+      <h3>Limit screen time</h3>
+      <p>Social media can be fun, but too much leaves you tired and compared to others. Set a daily limit and go outside.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="habits"><div class="wrap">
+  <h2>Your daily wellness checklist</h2>
+  <p class="lead">Tick the habits you complete today. Small wins add up.</p>
+  <ul class="habits">
+    <li><label><input type="checkbox"><span>Drank 6 to 8 glasses of water</span></label></li>
+    <li><label><input type="checkbox"><span>Moved for at least 30 minutes</span></label></li>
+    <li><label><input type="checkbox"><span>Ate fruits and vegetables</span></label></li>
+    <li><label><input type="checkbox"><span>Had a healthy breakfast</span></label></li>
+    <li><label><input type="checkbox"><span>Took a 5-minute breathing break</span></label></li>
+    <li><label><input type="checkbox"><span>Spent time in sunlight or outdoors</span></label></li>
+    <li><label><input type="checkbox"><span>Limited sugary drinks and snacks</span></label></li>
+    <li><label><input type="checkbox"><span>Slept 7 to 9 hours last night</span></label></li>
+    <li><label><input type="checkbox"><span>Washed hands and brushed teeth</span></label></li>
+  </ul>
+</div>
+</section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <h2>Common questions</h2>
+  <p class="lead">Quick answers to things people often ask.</p>
+  <details><summary>How much exercise do I really need?</summary><p>Adults should aim for at least 150 minutes of moderate activity a week, such as brisk walking, plus muscle-strengthening exercise on two days. Children and teens need about 60 minutes a day.</p></details>
+  <details><summary>I have no time. What can I do?</summary><p>Split activity into short pieces: three 10-minute walks count. Take the stairs, walk while on calls and do squats while waiting for food to cook.</p></details>
+  <details><summary>How do I stay motivated?</summary><p>Start with a goal so small it feels easy. Track it, exercise with a friend, pick activities you enjoy and reward consistency rather than perfection.</p></details>
+  <details><summary>Is it okay to rest when I feel tired or sore?</summary><p>Yes. Mild soreness is normal and light movement helps. Sharp pain, dizziness or chest pain means stop and see a health professional.</p></details>
+  <details><summary>When should I see a doctor?</summary><p>Get regular check-ups, and see a doctor for ongoing pain, unusual tiredness, fever that does not go away, or before starting a new exercise program if you have a health condition.</p></details>
+</div></section>
+
+<section id="coaches"><div class="wrap">
+  <h2>Meet our coaches</h2>
+  <p class="lead">Click a coach to see their full profile.</p>
+  <div class="coaches">
+    <a class="coach" href="#coach1">
+      <img src="PFTaruza.jpg" alt="Coach PF Valiente Taruza" loading="lazy" width="400" height="400">
+      <h3>PF Valiente Taruza</h3>
+      <span class="role">Fitness Coach</span>
+      <p>Builds simple exercise routines for beginners.</p>
+      <span class="more">View profile</span>
+    </a>
+    <a class="coach" href="#coach2">
+      <img src="GianIsla.jpg" alt="Coach Gian Isla" loading="lazy" width="400" height="400">
+      <h3>Gian Isla</h3>
+      <span class="role">Nutrition Coach</span>
+      <p>Helps you plan affordable, balanced meals.</p>
+      <span class="more">View profile</span>
+    </a>
+    <a class="coach" href="#coach3">
+      <img src="MiguelZalvo.jpg" alt="Coach Miguel Carlo Zalvo" loading="lazy" width="400" height="400">
+      <h3>Miguel Carlo Zalvo</h3>
+      <span class="role">Mindfulness Coach</span>
+      <p>Teaches breathing, stress control and better sleep.</p>
+      <span class="more">View profile</span>
+    </a>
+    <a class="coach" href="#coach4">
+      <img src="RafaelMagpile.jpg" alt="Coach Rafael Magpile" loading="lazy" width="400" height="400">
+      <h3>Rafael Magpile</h3>
+      <span class="role">Recovery Coach</span>
+      <p>Guides stretching, mobility and safe recovery.</p>
+      <span class="more">View profile</span>
+    </a>
+  </div>
+</div>
+</section>
+
+<div class="modal coach-modal" id="coach1" role="dialog" aria-modal="true" aria-labelledby="coach1-title"><a class="backdrop" href="#coaches" tabindex="-1" aria-hidden="true"></a><article>
+  <img class="coach-photo" src="PFTaruza.jpg" alt="Coach PF Valiente Taruza">
+  <h3 id="coach1-title">PF Valiente Taruza</h3>
+
+  <h4>1. Personal Information</h4>
+  <ul class="info">
+    <li><b>Full Name:</b> PF Valiente Taruza</li>
+    <li><b>Age:</b> 18 years old</li>
+    <li><b>Gender:</b> Male</li>
+    <li><b>Contact Number:</b> 09915830148</li>
+    <li><b>Email Address:</b> pftaruza@gmail.com</li>
+    <li><b>Address or Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+ <h4>2. Professional Information</h4>
+<ul class="info">
+  <li><b>Professional Title:</b> Fitness Coach</li>
+  <li><b>Educational Background:</b> Bachelor's Degree in Physical Education</li>
+  <li><b>Professional Qualifications:</b> Knowledgeable in fitness assessment, exercise programming, strength training, and health coaching</li>
+  <li><b>Certifications and Training:</b> Certified Personal Trainer (CPT), First Aid and CPR Training</li>
+  <li><b>Years of Experience:</b> 3–5 Years</li>
+  <li><b>Area of Specialization:</b> Personal Fitness Training, Weight Management, Strength and Conditioning, and General Wellness</li>
+</ul>
+
+  <h4>4. Services Offered</h4>
+  <ul class="info">
+    <li>Individual Wellness Coaching</li>
+    <li>Health Education</li>
+  </ul>
+
+  <h4>5. Availability and Schedule</h4>
+  <ul class="info">
+    <li><b>Days:</b> Monday to Friday</li>
+    <li><b>Hours:</b> 9:00 AM to 5:00 PM</li>
+  </ul>
+
+  <h4>6. Contact and Social Media</h4>
+  <ul class="info">
+    <li><b>Contact Email:</b> miguel.zalvo@gmail.com</li>
+    <li><b>Office or Clinic Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <a class="close" href="#coaches">Close</a>
+</article>
+</div>
+
+<div class="modal coach-modal" id="coach2" role="dialog" aria-modal="true" aria-labelledby="coach2-title"><a class="backdrop" href="#coaches" tabindex="-1" aria-hidden="true"></a><article>
+  <img class="coach-photo" src="GianIsla.jpg" alt="Coach Gian Isla">
+  <h3 id="coach2-title">Gian Isla</h3>
+
+  <h4>1. Personal Information</h4>
+  <ul class="info">
+    <li><b>Full Name:</b> Gian Isla </li>
+    <li><b>Age:</b> 18 years old</li>
+    <li><b>Gender:</b> Female</li>
+    <li><b>Contact Number:</b> </li>
+    <li><b>Email Address:</b> islagian@gmail.com</li>
+    <li><b>Address or Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+<h4>2. Professional Information</h4>
+<ul class="info">
+  <li><b>Professional Title:</b> Nutrition Coach</li>
+  <li><b>Educational Background:</b> Bachelor's Degree in Nutrition and Dietetics</li>
+  <li><b>Professional Qualifications:</b> Knowledgeable in balanced nutrition, meal planning, healthy eating habits, food selection, and basic nutritional assessment</li>
+  <li><b>Certifications and Training:</b> Nutrition Coaching Certification, Food Safety Training, and Basic Health and Wellness Education</li>
+  <li><b>Years of Experience:</b> 2–5 Years</li>
+  <li><b>Area of Specialization:</b> Healthy Eating, Nutrition Education, Meal Planning, Balanced Diet, and General Wellness</li>
+</ul>
+
+  <h4>3. Health and Wellness Specialization</h4>
+  <ul class="info">
+    <li>Physical Fitness and Exercise</li>
+  </ul>
+
+  <h4>4. Services Offered</h4>
+  <ul class="info">
+    <li>Individual Wellness Coaching</li>
+    <li>Health Education</li>
+  </ul>
+
+  <h4>5. Availability and Schedule</h4>
+  <ul class="info">
+    <li><b>Days:</b> Monday to Friday</li>
+    <li><b>Hours:</b> 9:00 AM to 5:00 PM</li>
+  </ul>
+
+  <h4>6. Contact and Social Media</h4>
+  <ul class="info">
+    <li><b>Contact Email:</b> islagian@gmail.com</li>
+    <li><b>Office or Clinic Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <a class="close" href="#coaches">Close</a>
+</article>
+</div>
+
+<div class="modal coach-modal" id="coach3" role="dialog" aria-modal="true" aria-labelledby="coach3-title"><a class="backdrop" href="#coaches" tabindex="-1" aria-hidden="true"></a><article>
+  <img class="coach-photo" src="MiguelZalvo.jpg" alt="Coach Miguel Carlo Zalvo">
+  <h3 id="coach3-title">Migel Carlo Zalvo</h3>
+
+  <h4>1. Personal Information</h4>
+  <ul class="info">
+    <li><b>Full Name:</b> Miguel Carlo Zalvo </li>
+    <li><b>Age:</b> 18 years old</li>
+    <li><b>Gender:</b> Male</li>
+    <li><b>Contact Number:</b> </li>
+    <li><b>Email Address:</b> miguelzalvo@gmail.com</li>
+    <li><b>Address or Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <h4>2. Professional Information</h4>
+  <ul class="info">
+    <li><b>Professional Title:</b> Mindfulness Coach</li>
+    <li><b>Educational Background:</b> Bachelor's Degree in Psychology</li>
+    <li><b>Professional Qualifications:</b> Knowledgeable in stress management, meditation techniques, emotional well-being, and mindfulness practices</li>
+    <li><b>Certifications and Training:</b> Mindfulness-Based Stress Reduction (MBSR) Certification, Meditation Instruction Training</li>
+    <li><b>Years of Experience:</b> 2–5 Years</li>
+    <li><b>Area of Specialization:</b> Stress Management, Emotional Well-Being, Meditation, and Mindfulness Practices</li>
+  </ul>
+
+  <h4>3. Health and Wellness Specialization</h4>
+  <ul class="info">
+    <li>Physical Fitness and Exercise</li>
+  </ul>
+
+  <h4>4. Services Offered</h4>
+  <ul class="info">
+    <li>Individual Wellness Coaching</li>
+    <li>Health Education</li>
+  </ul>
+
+  <h4>5. Availability and Schedule</h4>
+  <ul class="info">
+    <li><b>Days:</b> Monday to Friday</li>
+    <li><b>Hours:</b> 9:00 AM to 5:00 PM</li>
+  </ul>
+
+  <h4>6. Contact and Social Media</h4>
+  <ul class="info">
+    <li><b>Contact Email:</b> miguelzalvo@gmail.com</li>
+    <li><b>Office or Clinic Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <a class="close" href="#coaches">Close</a>
+</article>
+</div>
+
+<div class="modal coach-modal" id="coach4" role="dialog" aria-modal="true" aria-labelledby="coach4-title"><a class="backdrop" href="#coaches" tabindex="-1" aria-hidden="true"></a><article>
+  <img class="coach-photo" src="RafaelMagpile.jpg" alt="Coach Rafael Magpile">
+  <h3 id="coach4-title">Rafael Magpile</h3>
+
+  <h4>1. Personal Information</h4>
+  <ul class="info">
+    <li><b>Full Name:</b> Rafael Magpile</li>
+    <li><b>Age:</b> 18 years old</li>
+    <li><b>Gender:</b> Male</li>
+    <li><b>Contact Number:</b> </li>
+    <li><b>Email Address:</b> rafaelmagpile@gmail.com</li>
+    <li><b>Address or Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <h4>2. Professional Information</h4>
+  <ul class="info">
+    <li><b>Professional Title:</b> Recovery Coach</li>
+    <li><b>Educational Background:</b> Bachelor's Degree in Sports Science</li>
+    <li><b>Professional Qualifications:</b> Knowledgeable in injury prevention, rehabilitation techniques, and sports recovery protocols</li>
+    <li><b>Certifications and Training:</b> Sports Nutrition Certification, Injury Prevention Training, and Basic First Aid and Emergency Response</li>
+    <li><b>Years of Experience:</b> 2–5 Years</li>
+    <li><b>Area of Specialization:</b> Injury Prevention, Rehabilitation, Sports Recovery, and Performance Enhancement</li>
+  </ul>
+
+  <h4>3. Health and Wellness Specialization</h4>
+  <ul class="info">
+    <li>Physical Fitness and Exercise</li>
+  </ul>
+
+  <h4>4. Services Offered</h4>
+  <ul class="info">
+    <li>Individual Wellness Coaching</li>
+    <li>Health Education</li>
+  </ul>
+
+  <h4>5. Availability and Schedule</h4>
+  <ul class="info">
+    <li><b>Days:</b> Monday to Friday</li>
+    <li><b>Hours:</b> 9:00 AM to 5:00 PM</li>
+  </ul>
+
+  <h4>6. Contact and Social Media</h4>
+  <ul class="info">
+    <li><b>Contact Email:</b> rafaelmagpile@gmail.com</li>
+    <li><b>Office or Clinic Location:</b> Alangilan, Batangas City</li>
+  </ul>
+
+  <a class="close" href="#coaches">Close</a>
+</article>
+</div>
+
+<section id="appointment" class="alt"><div class="wrap">
+  <h2>APPOINTMENT NOW</h2>
+  <p class="lead">Book a session with one of our coaches. Fill in the form and we will confirm your schedule.</p>
+
+  <form id="booking-form" class="booking" novalidate>
+    <div class="row">
+      <label>Full name
+        <input type="text" name="name" required autocomplete="name" placeholder="Juan Dela Cruz">
+      </label>
+      <label>Age
+        <input type="number" name="age" min="5" max="100" required placeholder="18">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Email address
+        <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+      </label>
+      <label>Contact number
+        <input type="tel" name="phone" required autocomplete="tel" placeholder="09123456789">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Choose a coach
+        <select name="coach" required>
+          <option value="">Select a coach</option>
+          <option>PF Valiente Taruza (Fitness)</option>
+          <option>Gian Isla (Nutrition)</option>
+          <option>Miguel Zalvo (Mindfulness)</option>
+          <option>Rafael Magpile (Recovery)</option>
+        </select>
+      </label>
+      <label>Service
+        <select name="service" required>
+          <option value="">Select a service</option>
+          <option>Individual Wellness Coaching</option>
+          <option>Health Education</option>
+          <option>Exercise Plan</option>
+          <option>Nutrition Advice</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Preferred date
+        <input type="date" name="date" id="appt-date" required>
+      </label>
+      <label>Preferred time
+        <input type="time" name="time" min="09:00" max="17:00" required>
+      </label>
+    </div>
+
+    <label>Notes (optional)
+      <textarea name="notes" rows="3" placeholder="Tell us your goals or any health concerns"></textarea>
+    </label>
+
+    <button type="submit" class="btn">Book appointment</button>
+    <p class="form-msg" id="booking-msg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="hint">Coaches are available Monday to Friday, 9:00 AM to 5:00 PM.</p>
+  </div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About and contact</h2>
+  <p class="lead">Learn who we are and how to reach us.</p>
+  <div class="grid">
+    <div class="card"><h3>About BATWHEALTH</h3><p>Healthy Minds, Healthy Spartans is a simple health and wellness guide for students, families and anyone who wants to feel better. We share practical tips on movement, food, sleep and stress.</p></div>
+    <div class="card"><h3>Contact us</h3><p>Questions, feedback or ideas are welcome.</p><ul><li>Email: <a href="mailto:batwhealth@gmail.com">batwhealth@gmail.com</a></li><li>Replies within 1 to 2 days</li></ul></div>
+  </div>
+</div></section>
+
+</main>
+
+<!-- Pop-up workouts -->
+<div class="modal" id="cardio" role="dialog" aria-modal="true" aria-labelledby="cardio-title"><a class="backdrop" href="#exercise" tabindex="-1" aria-hidden="true"></a><article>
+  <h3 id="cardio-title">Cardio: 20 minutes</h3><p>Warm up for 3 minutes with a slow walk, then do each move for 40 seconds with 20 seconds rest. Repeat twice.</p>
+  <ol><li><b>Jumping jacks:</b> arms and legs out, then in, at a steady pace.</li><li><b>High knees:</b> run in place, lifting knees to hip height.</li><li><b>Butt kicks:</b> jog in place, heels toward your glutes.</li><li><b>Skater hops:</b> leap side to side, landing softly on one leg.</li></ol>
+  <p class="tip">Tip: you should be able to talk but not sing. Low impact option: step side to side instead of jumping.</p>
+  <a class="close" href="#exercise">Close</a>
+</article></div>
+
+<div class="modal" id="strength" role="dialog" aria-modal="true" aria-labelledby="strength-title"><a class="backdrop" href="#exercise" tabindex="-1" aria-hidden="true"></a><article>
+  <h3 id="strength-title">Strength: 25 minutes</h3><p>Do 3 rounds. Rest 60 seconds between rounds.</p>
+  <ol><li><b>Squats:</b> 12 reps. Sit back as if on a chair, chest up, knees over toes.</li><li><b>Push-ups:</b> 8 to 10 reps. Use your knees or a wall if needed.</li><li><b>Lunges:</b> 10 reps per leg. Step forward and lower until both knees bend.</li><li><b>Plank:</b> hold 20 to 40 seconds. Keep your body in a straight line.</li><li><b>Glute bridge:</b> 12 reps. Lift hips by squeezing your glutes.</li></ol>
+  <p class="tip">Tip: slow and controlled beats fast and sloppy. Breathe out as you push.</p>
+  <a class="close" href="#exercise">Close</a>
+</article></div>
+
+<div class="modal" id="stretch" role="dialog" aria-modal="true" aria-labelledby="stretch-title"><a class="backdrop" href="#exercise" tabindex="-1" aria-hidden="true"></a><article>
+  <h3 id="stretch-title">Stretch: 10 minutes</h3><p>Hold each stretch for 20 to 30 seconds. Never bounce or force it.</p>
+  <ol><li><b>Cat-cow:</b> on hands and knees, arch and round your back slowly.</li><li><b>Hamstring stretch:</b> sit, extend one leg, reach toward your toes.</li><li><b>Quad stretch:</b> stand, pull your heel toward your glute.</li><li><b>Shoulder and neck roll:</b> drop your ears toward each shoulder.</li><li><b>Child's pose:</b> sit back on your heels, arms stretched forward.</li></ol>
+  <p class="tip">Tip: stretch when your muscles are warm, such as after a workout or a warm shower.</p>
+  <a class="close" href="#exercise">Close</a>
+</article></div>
+
+<div class="modal" id="breathing" role="dialog" aria-modal="true" aria-labelledby="breathing-title"><a class="backdrop" href="#exercise" tabindex="-1" aria-hidden="true"></a><article>
+  <h3 id="breathing-title">Box breathing: 5 minutes</h3><p>Sit comfortably with your back straight and eyes closed. Repeat for 5 minutes.</p>
+  <ol><li><b>Inhale</b> through your nose for 4 seconds.</li><li><b>Hold</b> your breath for 4 seconds.</li><li><b>Exhale</b> slowly through your mouth for 4 seconds.</li><li><b>Hold</b> empty for 4 seconds.</li></ol>
+  <p class="tip">Tip: use it before exams, when anxious or before bed. Stop if you feel dizzy.</p>
+  <a class="close" href="#exercise">Close</a>
+</article></div>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <p class="foot-logo">BATWHEALTH</p>
+  <p><strong>Healthy Minds, Healthy Spartans</strong>: small steps, healthy life.</p>
+</div>
+    <div class="foot-col">
+      <p class="foot-title">Explore</p>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#exercise">Exercise</a></li>
+        <li><a href="#nutrition">Nutrition</a></li>
+        <li><a href="#mind">Wellness</a></li>
+        <li><a href="#coaches">Coaches</a></li>
+        <li><a href="#appointment">Book an appointment</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-title">Contact</p>
+      <ul>
+        <li><a href="mailto:batwhealth@gmail.com">batwhealth@gmail.com</a></li>
+        <li>Alangilan, Batangas City</li>
+        <li>Monday to Friday, 9:00 AM to 5:00 PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2026 BATWHEALTH. All rights reserved.</p>
+    <a class="foot-top" href="#top">Back to top &uarr;</a>
+  </div>
+  <p class="foot-note">This website is for general education only and is not medical advice. Always consult a qualified health professional about your own health.</p>
+</div></footer>
+<script src="script.js"></script>
+<script>
+/* set the saved or system theme before first paint to avoid a flash */
+(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}
+if(!t){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}
+document.documentElement.dataset.theme=t;})();
+</script>
+</body>
 </html>
